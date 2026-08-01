@@ -9,6 +9,7 @@ A bright, private, kid-friendly digital paper-doll game. Upload a photo, line up
 - Nine hairstyles and ten choices each for tops, bottoms, and shoes
 - Random outfit, reset, gentle sound toggle, keyboard buttons, touch swiping, responsive layout, and reduced-motion support
 - Original placeholder SVG asset set and editable wardrobe data
+- Original AI-generated photorealistic studio backdrop with fabric-style shading
 
 ## Test locally
 
