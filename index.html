@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7048e8">
+  <title>Funny Dress-Up Studio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main>
+    <header><div><p class="eyebrow">MAKE A SILLY FRIEND!</p><h1>Funny Dress-Up Studio</h1></div><button id="soundButton" class="round" aria-pressed="true" aria-label="Turn sound off">🔊</button></header>
+    <section class="stage" aria-label="Your character"><div id="sparkles" aria-hidden="true"></div><canvas id="characterCanvas" width="800" height="1200" aria-label="Your dressed-up character"></canvas><p id="status" role="status">Pick clothes, then make a picture!</p></section>
+    <section class="actions" aria-label="Game actions"><label class="button primary" for="photoInput">📷 Upload Photo<input id="photoInput" type="file" accept="image/*" hidden></label><button id="randomButton" class="button">🎲 Random Outfit</button><button id="resetButton" class="button">↩ Reset</button><button id="saveButton" class="button success">💾 Save Picture</button></section>
+    <section id="wardrobes" class="wardrobes" aria-label="Choose an outfit"></section>
+  </main>
+  <dialog id="cropDialog" aria-labelledby="cropTitle"><form method="dialog" class="crop-card"><h2 id="cropTitle">Put your face in the circle</h2><p>Drag the picture. Use the slider to make it bigger or smaller.</p><canvas id="cropCanvas" width="500" height="500"></canvas><label>Zoom <input id="zoomRange" type="range" min=".5" max="3" step=".01" value="1"></label><div class="dialog-actions"><button value="cancel" class="button">Cancel</button><button id="usePhoto" value="default" class="button primary">Use Photo!</button></div></form></dialog>
+  <noscript><p class="warning">Funny Dress-Up Studio needs JavaScript to play.</p></noscript>
+  <script src="./script.js"></script>
+</body>
+</html>
